@@ -1,0 +1,62 @@
+'''
+-----------TYPE_C0NVERSION--------------
+The process of converting one to another type of data\
+
+Two Types
+
+type implicit(data conversion)
+it automatically convert one data type to another .
+
+
+
+
+
+
+type explicit
+(python developer convert the data one for another manually)
+
+
+a = 5
+b = 2.5
+c = a+b
+c =int(c)
+print(c)
+print(type(c))
+
+
+
+int------>float, complex
+float -------> int
+str -------->int
+str-------->float
+str------->list.touple,set
+list------->str,touple,set
+
+
+a = "12.12"
+b=float(a)
+b=int(b)
+print(b)
+print(type(b))
+
+a[1,2,3,4,5]
+b=str(a)
+b=touple(a)
+b=set(a)
+
+print(b)
+print(type(b))
+
+a = {
+    "name":"rohan",
+    "age":"99"
+}
+b=list(a.items())
+print(b)
+print(type(b))
+
+
+'''
+
+
+
